@@ -303,10 +303,14 @@ button {
 
 @media (max-width: 992px) {
     .header {
-        background-color: rgba(255, 255, 255, 0.88);
-        backdrop-filter: blur(10px);
-        -webkit-backdrop-filter: blur(10px);
+        background-color: rgba(255, 255, 255, 0.55);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
         padding: 12px 0;
+    }
+
+    .header--scrolled {
+        background-color: #ffffff;
     }
 
     .header__container {
@@ -314,7 +318,8 @@ button {
         row-gap: 12px;
     }
 
-    .header__nav {
+    .header__nav,
+    .navigation {
         order: 3;
         width: 100%;
         padding-top: 10px;
@@ -327,43 +332,9 @@ button {
         gap: 10px 18px;
         overflow-x: visible;
     }
-
-    .navigation__list {
-        gap: 20px;
-        /* Уменьшаем отступы между пунктами меню на ноутбуках и планшетах */
-    }
-}
-
-@media (max-width: 768px) {
-    .header__container {
-        flex-wrap: wrap;
-        /* Разрешаем перенос элементов на новую строку */
-        gap: 12px;
-    }
-
-    .navigation {
-        order: 3;
-        /* Переносим меню навигации в самый низ шапки (под лого и телефон) */
-        width: 100%;
-        border-top: 1px solid var(--color-border);
-        padding-top: 12px;
-    }
-
-    .navigation__list {
-        justify-content: space-between;
-        gap: 12px;
-        overflow-x: auto;
-        /* Если экран совсем узкий (320px), меню можно прокрутить пальцем */
-    }
-
-    .navigation__link {
-        font-size: 14px;
-        white-space: nowrap;
-    }
 }
 
 @media (max-width: 480px) {
-
     .logo img {
         width: 40px;
         height: 40px;
@@ -371,12 +342,20 @@ button {
 
     .logo__subtitle {
         display: none;
-        /* Скрываем мелкий подзаголовок логотипа на узких телефонах */
     }
 
     .header__phone {
         font-size: 15px;
     }
+}
+
+.logo__subtitle {
+    display: none;
+    /* Скрываем мелкий подзаголовок логотипа на узких телефонах */
+}
+
+.header__phone {
+    font-size: 15px;
 }
 
 /* ==========================================================================
@@ -495,22 +474,33 @@ button {
     }
 }
 
+/* ==========================================================================
+   АДАПТИВ ПЕРВОГО ЭКРАНА (HERO)
+   ========================================================================== */
+@media (max-width: 992px) {
+    .hero {
+        padding: 165px 0 80px;
+        background-position: 75% center;
+    }
+
+    .hero__title {
+        font-size: 38px;
+    }
+}
+
 @media (max-width: 768px) {
     .hero {
-        padding: 130px 0 48px;
-        /* На телефоне убираем боковой градиент, оставляя чистую картинку на весь фон */
+        padding: 175px 0 48px;
         background-image: url('img/hero-bg.jpg');
-        /* <-- Укажи то же имя файла */
         background-position: 70% top;
     }
 
     .hero__content {
         max-width: 100%;
         padding: 28px 24px;
-        background-color: rgba(255, 255, 255, 0.84);
-        backdrop-filter: blur(10px);
-        /* Эффект матового стекла поверх фото */
-        -webkit-backdrop-filter: blur(10px);
+        background-color: rgba(255, 255, 255, 0.68);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
         border-radius: var(--radius-md);
         box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
     }
@@ -527,31 +517,8 @@ button {
 
     .hero__actions {
         flex-direction: column;
-        /* Ставим кнопки друг под друга на всю ширину карточки */
         align-items: stretch;
     }
-}
-
-/* ==========================================================================
-   6. НАШИ УСЛУГИ (SERVICES)
-   ========================================================================== */
-.services {
-    padding: 90px 0;
-    background-color: var(--color-white);
-}
-
-.services__title {
-    font-size: 36px;
-    font-weight: 700;
-    text-align: center;
-    margin-bottom: 12px;
-}
-
-.services__subtitle {
-    font-size: 18px;
-    color: var(--color-text-muted);
-    text-align: center;
-    margin-bottom: 48px;
 }
 
 /* Сетка из 4 карточек на компьютере */
@@ -1257,7 +1224,7 @@ button {
     .cta {
         padding: 56px 0;
         /* На телефоне убираем боковой градиент и фокусируем кадр на диване */
-        background-image: url('img/cta-bg.jpg');
+        background-image: url('img/cta-bg.jpeg');
         /* <-- Укажи то же имя файла */
         background-position: 25% center;
     }
