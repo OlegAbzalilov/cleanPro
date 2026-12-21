@@ -26,8 +26,8 @@
                 <ul class="navigation__list">
                     <li class="navigation__item"><a href="#services" class="navigation__link">Услуги</a></li>
                     <li class="navigation__item"><a href="#about" class="navigation__link">О нас</a></li>
-                    <li class="navigation__item"><a href="#reviews" class="navigation__link">Отзывы</a></li>
                     <li class="navigation__item"><a href="#prices" class="navigation__link">Цены</a></li>
+                    <li class="navigation__item"><a href="#reviews" class="navigation__link">Отзывы</a></li>
                     <li class="navigation__item"><a href="#cta" class="navigation__link">Оставить заявку</a></li>
                 </ul>
             </nav>
@@ -55,7 +55,7 @@
                     </ul>
 
                     <div class="hero__actions">
-                        <button type="button" class="btn btn--primary">Заказать уборку</button>
+                        <a href="#cta" type="button" class="btn btn--primary">Заказать уборку</a>
                         <a href="#services" class="btn btn--outline">Узнать подробнее</a>
                     </div>
                 </div>
@@ -301,12 +301,16 @@
                     <p class="cta__subtitle">Оставьте заявку — и мы свяжемся с вами в течение 15 минут</p>
 
                     <form class="cta__form" action="#" method="post">
+                        <div class="cta__selected" id="cta-selected" hidden>
+                            <span id="cta-selected-text"></span>
+                            <button type="button" class="cta__selected-clear" id="cta-selected-clear" aria-label="Сбросить выбор">&times;</button>
+                        </div>
                         <input type="text" name="name" class="cta__input" placeholder="Ваше имя" required>
                         <input type="tel" name="phone" class="cta__input" placeholder="+7 (___) ___-__-__" required>
                         <button type="submit" class="btn btn--primary cta__btn">Оставить заявку</button>
                         <p class="cta__policy">Нажимая на кнопку, вы соглашаетесь с политикой конфиденциальности</p>
                     </form>
-                </div> <!-- <-- Перенесли закрывающий div сюда -->
+                </div>
             </div>
         </section>
     </main>
@@ -357,7 +361,19 @@
         </div>
     </footer>
 
-    <script src=" script.js"></script>
+    <!-- Модальное окно подробностей услуги -->
+    <div class="modal" id="service-modal" aria-hidden="true">
+        <div class="modal__overlay" data-modal-close></div>
+        <div class="modal__window" role="dialog" aria-modal="true">
+            <button type="button" class="modal__close" data-modal-close aria-label="Закрыть окно">&times;</button>
+            <h3 class="modal__title" id="modal-title">Название услуги</h3>
+            <p class="modal__text" id="modal-text">Описание услуги</p>
+            <ul class="modal__list" id="modal-list"></ul>
+            <a href="#cta" class="btn btn--primary modal__btn" id="modal-order-btn">Заказать эту услугу</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
