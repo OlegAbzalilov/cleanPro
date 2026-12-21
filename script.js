@@ -147,6 +147,57 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ==========================================================================
+    // 4. СЛАЙДЕР ОТЗЫВОВ (REVIEWS)
+    // ==========================================================================
+    const reviewsTrack = document.querySelector('.reviews__track');
+    const reviewCards = reviewsTrack ? Array.from(reviewsTrack.children) : [];
+    const prevArrow = document.querySelector('.reviews__arrow--prev');
+    const nextArrow = document.querySelector('.reviews__arrow--next');
+
+    if (reviewsTrack && reviewCards.length > 0 && prevArrow && nextArrow) {
+        let currentIndex = 0;
+
+        function getVisibleCardsCount() {
+            if (window.innerWidth <= 680) return 1;
+            if (window.innerWidth <= 1024) return 2;
+            return 3;
+        }
+
+        function updateSlider() {
+            const visibleCards = getVisibleCardsCount();
+            const maxIndex = Math.max(0, reviewCards.length - visibleCards);
+
+            if (currentIndex > maxIndex) {
+                currentIndex = maxIndex;
+            }
+
+            const cardWidth = reviewCards[0].offsetWidth;
+            const gap = 24;
+            const offset = currentIndex * (cardWidth + gap);
+
+            reviewsTrack.style.transform = `translateX(-${offset}px)`;
+        }
+
+        nextArrow.addEventListener('click', () => {
+            const visibleCards = getVisibleCardsCount();
+            const maxIndex = Math.max(0, reviewCards.length - visibleCards);
+
+            currentIndex = currentIndex < maxIndex ? currentIndex + 1 : 0;
+            updateSlider();
+        });
+
+        prevArrow.addEventListener('click', () => {
+            const visibleCards = getVisibleCardsCount();
+            const maxIndex = Math.max(0, reviewCards.length - visibleCards);
+
+            currentIndex = currentIndex > 0 ? currentIndex - 1 : maxIndex;
+            updateSlider();
+        });
+
+        window.addEventListener('resize', updateSlider);
+    }
+
+    // ==========================================================================
     // 5. УМНАЯ МАСКА ТЕЛЕФОНА (+7) И ОТПРАВКА ФОРМЫ ЗАЯВКИ
     // ==========================================================================
     const ctaForm = document.querySelector('.cta__form');

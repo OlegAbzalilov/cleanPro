@@ -1019,18 +1019,22 @@ button {
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    background-color: var(--color-primary);
-    color: var(--color-white);
+    background-color: #dbeafe;
+    color: var(--color-primary);
     font-size: 18px;
     font-weight: 700;
+    line-height: 1;
+    padding-bottom: 4px;
+    /* Компенсируем оптический сдвиг символа стрелки в шрифте */
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: background-color var(--transition);
+    transition: background-color var(--transition), color var(--transition);
 }
 
 .reviews__arrow:hover {
-    background-color: var(--color-primary-hover);
+    background-color: #bfdbfe;
+    color: var(--color-primary-hover);
 }
 
 .reviews__arrow--prev {
