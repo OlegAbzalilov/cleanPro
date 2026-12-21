@@ -1306,6 +1306,12 @@ button {
     .footer .header__contacts {
         align-items: center;
     }
+
+    .footer .navigation__list {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+    }
 }
 
 @media (max-width: 600px) {
@@ -1317,12 +1323,6 @@ button {
         flex-direction: column;
         gap: 24px;
         padding-bottom: 32px;
-    }
-
-    .footer .navigation__list {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 16px;
     }
 }
 
