@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CleanPro — Профессиональный клининговый сервис</title>
+    <link rel="icon" href="img/icons/logo.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header" id="header">
+        <div class="container header__container">
+            <a href="#" class="logo">
+                <img src="img/icons/logo.png" alt="">
+                <div class="logo__text">
+                    <span class="logo__title">Clean<span class="logo__title-accent">Pro</span></span>
+                    <span class="logo__subtitle">Профессиональный клининговый сервис</span>
+                </div>
+            </a>
+
+            <nav class="navigation">
+                <ul class="navigation__list">
+                    <li class="navigation__item"><a href="#services" class="navigation__link">Услуги</a></li>
+                    <li class="navigation__item"><a href="#about" class="navigation__link">О нас</a></li>
+                    <li class="navigation__item"><a href="#reviews" class="navigation__link">Отзывы</a></li>
+                    <li class="navigation__item"><a href="#prices" class="navigation__link">Цены</a></li>
+                    <li class="navigation__item"><a href="#cta" class="navigation__link">Оставить заявку</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__contacts">
+                <a href="tel:+74951234567" class="header__phone">+7 (495) 123-45-67</a>
+                <div class="header__hours">Звоните с 9:00 до 21:00</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Первый экран (Hero) -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Идеальная чистота в вашем пространстве</h1>
+                    <p class="hero__desc">Профессиональный клининг квартир, домов и офисов в Москве</p>
+
+                    <ul class="hero__features">
+                        <li class="hero__feature-item">Быстро и качественно</li>
+                        <li class="hero__feature-item">Безопасные средства</li>
+                        <li class="hero__feature-item">Удобный сервис</li>
+                    </ul>
+
+                    <div class="hero__actions">
+                        <button type="button" class="btn btn--primary">Заказать уборку</button>
+                        <a href="#services" class="btn btn--outline">Узнать подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Наши услуги -->
+        <section class="services" id="services">
+            <div class="container">
+                <h2 class="services__title">Наши услуги</h2>
+                <p class="services__subtitle">Профессиональный клининг для любых задач</p>
+
+                <div class="services__grid">
+                    <article class="service-card">
+                        <div class="service-card__top">
+                            <img src="img/services_uborka-kvartir.jpg" width="758" height="474" alt="Уборка квартир" class="service-card__img">
+                            <div class="service-card__icon">
+                                <img src="img/icons/icon_uborka-kvartir.svg" alt="" width="24" height="24">
+                            </div>
+                        </div>
+                        <h3 class="service-card__title">Уборка квартир</h3>
+                        <p class="service-card__desc">Поддерживающая и генеральная уборка</p>
+                        <button type="button" class="service-card__btn">Узнать больше</button>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__top">
+                            <img src="img/services_uborka-ofisov.jpg" width="758" height="474" alt="Уборка офисов" class="service-card__img">
+                            <div class="service-card__icon">
+                                <img src="img/icons/icon_uborka-ofisov.svg" alt="" width="24" height="24">
+                            </div>
+                        </div>
+                        <h3 class="service-card__title">Уборка офисов</h3>
+                        <p class="service-card__desc">Чистота для продуктивной работы</p>
+                        <button type="button" class="service-card__btn">Узнать больше</button>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__top">
+                            <img src="img/services_uborka-domov-i-kottedzhey.jpg" width="758" height="474" alt="Уборка домов и коттеджей" class="service-card__img">
+                            <div class="service-card__icon">
+                                <img src="img/icons/icon_uborka-domov-i-kottedzhey.svg" alt="" width="24" height="24">
+                            </div>
+                        </div>
+                        <h3 class="service-card__title">Уборка домов и коттеджей</h3>
+                        <p class="service-card__desc">Индивидуальный подход</p>
+                        <button type="button" class="service-card__btn">Узнать больше</button>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__top">
+                            <img src="img/services_uborka-posle-remonta.jpg" width="758" height="474" alt="Уборка после ремонта" class="service-card__img">
+                            <div class="service-card__icon">
+                                <img src="img/icons/icon_uborka-posle-remonta.svg" alt="" width="24" height="24">
+                            </div>
+                        </div>
+                        <h3 class="service-card__title">Уборка после ремонта</h3>
+                        <p class="service-card__desc">Удалим строительную пыль и грязь</p>
+                        <button type="button" class="service-card__btn">Узнать больше</button>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Почему выбирают CleanPro? -->
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="about__title">Почему выбирают CleanPro?</h2>
+
+                <div class="about__grid">
+                    <article class="about-card">
+                        <div class="about-card__icon">
+                            <img src="img/icons/icon_assurance.svg" alt="" width="36" height="36">
+                        </div>
+                        <h3 class="about-card__title">Гарантия качества</h3>
+                        <p class="about-card__desc">Если что-то не устроит — переделаем бесплатно</p>
+                    </article>
+
+                    <article class="about-card">
+                        <div class="about-card__icon">
+                            <img src="img/icons/icon_oper.svg" alt="" width="36" height="36">
+                        </div>
+                        <h3 class="about-card__title">Оперативный выезд</h3>
+                        <p class="about-card__desc">Приезд в течение 1-2 часов</p>
+                    </article>
+
+                    <article class="about-card">
+                        <div class="about-card__icon">
+                            <img src="img/icons/icon_eco.svg" alt="" width="36" height="36">
+                        </div>
+                        <h3 class="about-card__title">Экологичные средства</h3>
+                        <p class="about-card__desc">Безопасно для вас, детей и животных</p>
+                    </article>
+
+                    <article class="about-card">
+                        <div class="about-card__icon">
+                            <img src="img/icons/icon_support.svg" alt="" width="36" height="36">
+                        </div>
+                        <h3 class="about-card__title">Поддержка 24/7</h3>
+                        <p class="about-card__desc">Ответим на любые вопросы</p>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Прозрачные цены -->
+        <section class="prices" id="prices">
+            <div class="container">
+                <h2 class="prices__title">Прозрачные цены</h2>
+                <p class="prices__subtitle">Без скрытых платежей</p>
+
+                <div class="prices__grid">
+                    <article class="prices-card">
+                        <h3 class="prices-card__title">Базовая уборка</h3>
+                        <div class="prices-card__price">от 2 500 ₽</div>
+                        <p class="prices-card__note">за однокомнатную квартиру</p>
+                        <ul class="prices-card__list">
+                            <li class="prices-card__item">Уборка всех зон</li>
+                            <li class="prices-card__item">Протирка поверхностей</li>
+                            <li class="prices-card__item">Мытье полов</li>
+                        </ul>
+                        <button type="button" class="btn btn--outline prices-card__btn">Заказать</button>
+                    </article>
+
+                    <article class="prices-card prices-card--popular">
+                        <span class="prices-card__badge">Популярный</span>
+                        <h3 class="prices-card__title">Генеральная уборка</h3>
+                        <div class="prices-card__price">от 4 500 ₽</div>
+                        <p class="prices-card__note">за однокомнатную квартиру</p>
+                        <ul class="prices-card__list">
+                            <li class="prices-card__item">Всё из поддерживающей уборки</li>
+                            <li class="prices-card__item">Мойка окон и балконов</li>
+                            <li class="prices-card__item">Удаление сложных загрязнений</li>
+                        </ul>
+                        <button type="button" class="btn btn--primary prices-card__btn">Заказать</button>
+                    </article>
+
+                    <article class="prices-card">
+                        <h3 class="prices-card__title">Уборка после ремонта</h3>
+                        <div class="prices-card__price">от 6 000 ₽</div>
+                        <p class="prices-card__note">за однокомнатную квартиру</p>
+                        <ul class="prices-card__list">
+                            <li class="prices-card__item">Удаление строительной пыли</li>
+                            <li class="prices-card__item">Мойка всех поверхностей</li>
+                            <li class="prices-card__item">Вынос мусора</li>
+                        </ul>
+                        <button type="button" class="btn btn--outline prices-card__btn">Заказать</button>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Отзывы наших клиентов -->
+        <section class="reviews" id="reviews">
+            <div class="container">
+                <h2 class="reviews__title">Отзывы наших клиентов</h2>
+
+                <div class="reviews__slider">
+                    <div class="reviews__track">
+                        <article class="reviews-card">
+                            <img src="img/client_anna-petrova.jpeg" width="64" height="64" alt="Анна Петрова" class="reviews-card__avatar">
+                            <div class="reviews-card__body">
+                                <p class="reviews-card__text">
+                                    «Отличный сервис! Квартира блестит, а я сэкономила кучу времени.»
+                                </p>
+                                <div class="reviews-card__footer">
+                                    <h3 class="reviews-card__author">Анна Петрова</h3>
+                                    <div class="reviews-card__rating" aria-label="Оценка 5 из 5"></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="reviews-card">
+                            <img src="img/client_igor-smirnov.jpeg" width="64" height="64" alt="Игорь Смирнов" class="reviews-card__avatar">
+                            <div class="reviews-card__body">
+                                <p class="reviews-card__text">«Быстро, качественно, без лишней мороки. Рекомендую»</p>
+                                <div class="reviews-card__footer">
+                                    <h3 class="reviews-card__author">Игорь Смирнов</h3>
+                                    <div class="reviews-card__rating" aria-label="Оценка 5 из 5"></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="reviews-card">
+                            <img src="img/client_elena-kuznetsova.jpeg" width="64" height="64" alt="Елена Кузнецова" class="reviews-card__avatar">
+                            <div class="reviews-card__body">
+                                <p class="reviews-card__text">«Профессиональный подход и вежливый персонал»</p>
+                                <div class="reviews-card__footer">
+                                    <h3 class="reviews-card__author">Елена Кузнецова</h3>
+                                    <div class="reviews-card__rating" aria-label="Оценка 5 из 5"></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="reviews-card">
+                            <img src="img/client_aygul-mannanova.jpeg" width="64" height="64" alt="Айгуль Маннанова" class="reviews-card__avatar">
+                            <div class="reviews-card__body">
+                                <p class="reviews-card__text">«Обращаемся в третий раз. Как всегда всё отлично!»</p>
+                                <div class="reviews-card__footer">
+                                    <h3 class="reviews-card__author">Айгуль Маннанова</h3>
+                                    <div class="reviews-card__rating" aria-label="Оценка 5 из 5"></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="reviews-card">
+                            <img src="img/client_vitaly-karelin.jpeg" width="64" height="64" alt="Виталий Карелин" class="reviews-card__avatar">
+                            <div class="reviews-card__body">
+                                <p class="reviews-card__text">«Класс сервис! Всем рекомендую!»</p>
+                                <div class="reviews-card__footer">
+                                    <h3 class="reviews-card__author">Виталий Карелин</h3>
+                                    <div class="reviews-card__rating" aria-label="Оценка 5 из 5"></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="reviews-card">
+                            <img src="img/client_larisa-kuharchuk.jpeg" width="64" height="64" alt="Лариса Кухарчук" class="reviews-card__avatar">
+                            <div class="reviews-card__body">
+                                <p class="reviews-card__text">«Отличная компания! Успехов и процветания!»</p>
+                                <div class="reviews-card__footer">
+                                    <h3 class="reviews-card__author">Лариса Кухарчук</h3>
+                                    <div class="reviews-card__rating" aria-label="Оценка 5 из 5"></div>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+                    <button type="button" class="reviews__arrow reviews__arrow--prev" aria-label="Предыдущий отзыв">&larr;</button>
+                    <button type="button" class="reviews__arrow reviews__arrow--next" aria-label="Следующий отзыв">&rarr;</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Баннер -->
+        <section class="cta" id="cta">
+            <div class="container cta__container">
+                <div class="cta__content">
+                    <h2>Готовы к идеальной чистоте?</h2>
+                    <p class="cta__subtitle">Оставьте заявку — и мы свяжемся с вами в течение 15 минут</p>
+
+                    <form class="cta__form" action="#" method="post">
+                        <input type="text" name="name" class="cta__input" placeholder="Ваше имя" required>
+                        <input type="tel" name="phone" class="cta__input" placeholder="+7 (___) ___-__-__" required>
+                        <button type="submit" class="btn btn--primary cta__btn">Оставить заявку</button>
+                        <p class="cta__policy">Нажимая на кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+                    </form>
+                </div> <!-- <-- Перенесли закрывающий div сюда -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer" id="footer">
+        <div class="container footer__container">
+            <a href="#" class="logo">
+                <img src="img/icons/logo.png" alt="">
+                <div class="logo__text">
+                    <span class="logo__title">Clean<span class="logo__title-accent">Pro</span></span>
+                    <span class="logo__subtitle">Профессиональный клининговый сервис</span>
+                </div>
+            </a>
+
+            <nav class="navigation">
+                <ul class="navigation__list">
+                    <li class="navigation__item"><a href="#services" class="navigation__link">Услуги</a></li>
+                    <li class="navigation__item"><a href="#about" class="navigation__link">О нас</a></li>
+                    <li class="navigation__item"><a href="#reviews" class="navigation__link">Отзывы</a></li>
+                    <li class="navigation__item"><a href="#prices" class="navigation__link">Цены</a></li>
+                    <li class="navigation__item"><a href="#cta" class="navigation__link">Оставить заявку</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__contacts">
+                <a href="tel:+74951234567" class="header__phone">+7 (495) 123-45-67</a>
+                <div class="header__hours">Звоните с 9:00 до 21:00</div>
+            </div>
+
+            <div class="socmedia footer__socmedia">
+                <a href="" class="socmedia__link">
+                    <img src="img/icons/vk_icon.svg" alt="Вконтакте">
+                </a>
+
+                <a href="" class="socmedia__link">
+                    <img src="img/icons/telegram_icon.svg" alt="Telegram">
+                </a>
+
+                <a href="" class="socmedia__link">
+                    <img src="img/icons/max_icon.svg" alt="Max">
+                </a>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <p class="footer__copy">&copy; 2026 CleanPro. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src=" script.js"></script>
+</body>
+
+</html>
