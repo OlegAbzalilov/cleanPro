@@ -176,24 +176,31 @@ document.addEventListener('DOMContentLoaded', () => {
             const offset = currentIndex * (cardWidth + gap);
 
             reviewsTrack.style.transform = `translateX(-${offset}px)`;
+
+            // Блокируем левую стрелку в самом начале, а правую — на 6-м отзыве
+            prevArrow.disabled = currentIndex === 0;
+            nextArrow.disabled = currentIndex >= maxIndex;
         }
 
         nextArrow.addEventListener('click', () => {
             const visibleCards = getVisibleCardsCount();
             const maxIndex = Math.max(0, reviewCards.length - visibleCards);
 
-            currentIndex = currentIndex < maxIndex ? currentIndex + 1 : 0;
-            updateSlider();
+            if (currentIndex < maxIndex) {
+                currentIndex++;
+                updateSlider();
+            }
         });
 
         prevArrow.addEventListener('click', () => {
-            const visibleCards = getVisibleCardsCount();
-            const maxIndex = Math.max(0, reviewCards.length - visibleCards);
-
-            currentIndex = currentIndex > 0 ? currentIndex - 1 : maxIndex;
-            updateSlider();
+            if (currentIndex > 0) {
+                currentIndex--;
+                updateSlider();
+            }
         });
 
+        // Вызываем сразу при загрузке, чтобы левая стрелка на старте была заблокирована
+        updateSlider();
         window.addEventListener('resize', updateSlider);
     }
 
@@ -278,7 +285,11 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-
+    // Автоматическое обновление года в подвале
+    const yearSpan = document.getElementById('current-year');
+    if (yearSpan) {
+        yearSpan.textContent = new Date().getFullYear();
+    }
 
 });
 
