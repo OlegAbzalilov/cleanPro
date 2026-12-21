@@ -82,7 +82,6 @@
 
 html {
     scroll-behavior: smooth;
-    /* Плавная прокрутка по якорным ссылкам */
 }
 
 body {
@@ -91,6 +90,11 @@ body {
     line-height: 1.5;
     color: var(--color-text);
     background-color: var(--color-white);
+    overflow-x: hidden;
+}
+
+html,
+body {
     overflow-x: hidden;
 }
 
@@ -335,9 +339,27 @@ button {
 }
 
 @media (max-width: 480px) {
+    .header {
+        padding: 10px 0;
+    }
+
+    .header__container {
+        justify-content: center;
+        row-gap: 8px;
+    }
+
+    .header__contacts {
+        align-items: center;
+        text-align: center;
+    }
+
     .logo img {
-        width: 40px;
-        height: 40px;
+        width: 36px;
+        height: 36px;
+    }
+
+    .logo__title {
+        font-size: 20px;
     }
 
     .logo__subtitle {
@@ -345,9 +367,14 @@ button {
     }
 
     .header__phone {
-        font-size: 15px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding-top: 220px;
     }
 }
+
 
 /* ==========================================================================
    5. ПЕРВЫЙ ЭКРАН (HERO)
@@ -355,7 +382,6 @@ button {
 .hero {
     position: relative;
     padding: 150px 0 110px;
-    /* Увеличили отступ сверху под прозрачную шапку */
     background-color: var(--color-bg-light);
     background-image:
         linear-gradient(90deg,
@@ -363,10 +389,8 @@ button {
             rgba(240, 246, 252, 0.88) 45%,
             rgba(240, 246, 252, 0.1) 100%),
         url('img/hero-bg.jpg');
-    /* <-- Проверь имя своего файла */
     background-repeat: no-repeat;
-    background-position: right top;
-    /* Привязываем фото к верхнему краю, чтобы голова не обрезалась */
+    background-position: 82% top;
     background-size: cover;
 }
 
@@ -466,9 +490,9 @@ button {
 
 @media (max-width: 768px) {
     .hero {
-        padding: 175px 0 48px;
+        padding: 205px 0 48px;
         background-image: url('img/hero-bg.jpg');
-        background-position: 70% top;
+        background-position: 76% top;
     }
 
     .hero__content {
@@ -494,6 +518,37 @@ button {
     .hero__actions {
         flex-direction: column;
         align-items: stretch;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 10px 0;
+    }
+
+    .header__container {
+        row-gap: 8px;
+    }
+
+    .logo img {
+        width: 36px;
+        height: 36px;
+    }
+
+    .logo__title {
+        font-size: 20px;
+    }
+
+    .logo__subtitle {
+        display: none;
+    }
+
+    .header__phone {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding-top: 220px;
     }
 }
 
@@ -1124,9 +1179,9 @@ button {
     width: 100%;
     max-width: 480px;
     padding: 36px 32px;
-    background-color: rgba(255, 255, 255, 0.86);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    background-color: rgba(255, 255, 255, 0.68);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
     border-radius: var(--radius-md);
     box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
     text-align: center;
@@ -1241,6 +1296,21 @@ button {
     }
 }
 
+@media (max-width: 768px) {
+    .cta {
+        padding: 56px 0;
+        background-image: url('img/cta-bg.jpeg');
+        background-position: 25% center;
+    }
+
+    .cta__content {
+        padding: 28px 24px;
+        background-color: rgba(255, 255, 255, 0.58);
+        backdrop-filter: blur(5px);
+        -webkit-backdrop-filter: blur(5px);
+    }
+}
+
 /* ==========================================================================
    11. ПОДВАЛ САЙТА (FOOTER)
    ========================================================================== */
@@ -1338,9 +1408,52 @@ button {
     }
 
     .footer__container {
-        flex-direction: column;
-        gap: 24px;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 24px 12px;
         padding-bottom: 32px;
+    }
+
+    .footer .header__contacts {
+        align-items: flex-end;
+        text-align: right;
+    }
+
+    .footer__socials {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer__container {
+        justify-content: center;
+    }
+
+    .footer .header__contacts {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+@media (max-width: 1180px) {
+    .footer__container {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+        gap: 28px;
+    }
+
+    .footer .header__contacts {
+        align-items: center;
+    }
+
+    .footer .navigation__list {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
     }
 }
 
