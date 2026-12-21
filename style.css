@@ -497,6 +497,28 @@ button {
     }
 }
 
+/* ==========================================================================
+   6. НАШИ УСЛУГИ (SERVICES)
+   ========================================================================== */
+.services {
+    padding: 90px 0;
+    background-color: var(--color-white);
+}
+
+.services__title {
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.services__subtitle {
+    font-size: 18px;
+    color: var(--color-text-muted);
+    text-align: center;
+    margin-bottom: 48px;
+}
+
 /* Сетка из 4 карточек на компьютере */
 .services__grid {
     display: grid;
